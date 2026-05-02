@@ -166,6 +166,15 @@ nextwork-rag-api/
 
 ---
 
+## Acknowledgments
+
+This project was built while exploring NextWork's "Build a RAG API with FastAPI" 
+curriculum on [learn.nextwork.org](https://learn.nextwork.org). Their structured 
+approach to teaching production RAG patterns — chunking strategy, embedding-based 
+retrieval, and grounded LLM generation — shaped the architecture of this build.
+
+---
+
 ## 📝 License
 
 MIT
